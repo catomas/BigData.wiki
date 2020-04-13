@@ -19,7 +19,7 @@
  # GESTIÓN DE ARCHIVOS VÍA HUE en AMAZON EMR
 * Entrando a la Interfaz de HUE
 
-![](https://github.com/catomas/BigData/blob/master/BitacoraLaboratorio/12(entrandoalainterfazdeHue.png)
+![](https://github.com/catomas/BigData/blob/master/BitacoraLaboratorio/14(archivosEnhue.png)
 
 * Subiendo archivos via HUE al CLuster EMR 
 
