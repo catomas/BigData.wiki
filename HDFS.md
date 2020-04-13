@@ -16,7 +16,7 @@
 ![](https://github.com/catomas/BigData/blob/master/BitacoraLaboratorio/6.2.png)
 
 
- # GESTIÓN DE ARCHIVOS VÍA HUE en AMAZON EMR
+## GESTIÓN DE ARCHIVOS VÍA HUE en AMAZON EMR
 * Entrando a la Interfaz de HUE
 
 ![](https://github.com/catomas/BigData/blob/master/BitacoraLaboratorio/12(entrandoalainterfazdeHue).png)
@@ -24,6 +24,10 @@
 * Subiendo archivos via HUE al CLuster EMR 
 
 ![](https://github.com/catomas/BigData/blob/master/BitacoraLaboratorio/14(archivosEnhue).png)
+
+### (Tambien se entro al Cluster por la Terminal)
+
+![](https://github.com/catomas/BigData/blob/master/BitacoraLaboratorio/11(entrandoAlClusterporShell).png)
 
 
 
