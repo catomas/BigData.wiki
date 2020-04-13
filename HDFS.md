@@ -5,7 +5,7 @@
 ![](https://github.com/catomas/BigData/blob/master/BitacoraLaboratorio/5(copiaDeaArchivosPorAmbari).png)
 
 ### Jupiter/local 
-* Por_jupiter_ hacedimos para copiar los archivos por la terminarl
+* Por__jupiter__ hacedimos para copiar los archivos por la terminarl
   * primero creamos la carpeta
 ![](https://github.com/catomas/BigData/blob/master/BitacoraLaboratorio/6(crearDatasetsViaShellaAmbari).png)
 
