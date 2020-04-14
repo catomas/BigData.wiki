@@ -14,5 +14,7 @@
 
 ### wordcount-mr.py
 
+* Por la terminal de _Jupiter_:
+
 ![](https://github.com/catomas/BigData/blob/master/BitacoraLaboratorio/18(2PY).png)
 
