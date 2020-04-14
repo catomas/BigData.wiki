@@ -5,6 +5,8 @@
 
 * Se habilitaron las entradas: 
 
+![](https://github.com/catomas/BigData/blob/master/BitacoraLaboratorio/21(conexioncluster).png)
+
 
 * Despues de copiar los archivos (vease la pagina de HDFS) se prosigio a destruir el cluster 
 
